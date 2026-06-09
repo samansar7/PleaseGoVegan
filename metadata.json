@@ -1,0 +1,6 @@
+{
+  "name": "PleaseGoVegan",
+  "description": "A high-converting website for PleaseGoVegan, featuring a 30-Day Vegan Challenge signup, interactive environmental impact calculator, and simple donation portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
